@@ -3,7 +3,7 @@ This repo contains archive of STM32 (www.st.com) F4_xx CubeMX repository.
 [Releases](https://github.com/pavel-a/stm32f4_libs/releases) in this repository vs. corresponding CubeMX versions are below.
 
 
-|CubeMX ver |     |F4 package ver. | Date |
+|CubeMX ver |Label|F4 package ver. | Date |
 |-----------|-----|-----------------|----------|
 |5.3? |F4.1.24.1| 1.24.1 | June? 2019 |
 |5.? |F4.1.24.0| 1.24 | Feb. 2019 |
